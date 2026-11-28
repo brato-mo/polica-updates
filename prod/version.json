@@ -1,12 +1,12 @@
 {
  "channel": "prod",
  "package": "ba.polica",
- "code": 134,
- "name": "2.31",
- "notes": "Ekran artikla: šifre istog artikla (zbir slobodne zalihe lijevo, svaka šifra sa svojom količinom i statusom desno) i narudžbe kupaca odmah ispod planograma. Keš slika proizvoda do 150 MB.",
- "size": 4319189,
- "sha256": "6cc3b31baa420a6782c328b9b388fcd619d842c59ca9158e75cbbd86036dc2e3",
- "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.31.apk",
+ "code": 135,
+ "name": "2.32",
+ "notes": "Narudžbe: poruka kupcu iz aplikacije. Na kartici narudžbe „Javi kupcu: spremno (SMS)“ uz prekidač „Da li je roba spremna?“, a za već obaviještenog kupca „Podsjeti“ s brojem dosadašnjih poruka. Uključene i sve popravke ekrana do 134-8.",
+ "size": 4339737,
+ "sha256": "879319dc50a700263742d13d1f35cf639f327c3bd52a785f074489bb93a5ecd8",
+ "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.32.apk",
  "cert": "443e361952c3c370e524a75f9fbb5fbf31197a30d13fa23262c36408c2a89982",
- "published": "2026-11-26T22:15:08Z"
+ "published": "2026-11-28T22:55:28Z"
 }
