@@ -1,12 +1,12 @@
 {
  "channel": "prod",
  "package": "ba.polica",
- "code": 135,
- "name": "2.32",
- "notes": "Narudžbe: poruka kupcu iz aplikacije. Na kartici narudžbe „Javi kupcu: spremno (SMS)“ uz prekidač „Da li je roba spremna?“, a za već obaviještenog kupca „Podsjeti“ s brojem dosadašnjih poruka. Uključene i sve popravke ekrana do 134-8.",
- "size": 4339737,
- "sha256": "879319dc50a700263742d13d1f35cf639f327c3bd52a785f074489bb93a5ecd8",
- "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.32.apk",
+ "code": 136,
+ "name": "2.33",
+ "notes": "Sigurnost: stranice koje samo čitaju StoreFront i MYJYSK ne mogu ništa upisati ni slati podatke na tuđe servere; upisi (poruka kupcu, Punjenje, OOPUS, SM/DM, Minus, Regulacija, AR posjeta) idu samo iz aplikacije i samo za svoj posao; prozor potvrde AR posjete pokazuje tačno ono što se šalje. Uključene i popravke ekrana 135-1 i 135-2.",
+ "size": 4356121,
+ "sha256": "634724ca63a25ae70ffabad1b708c659ff99e35c8b91f828518decd1b001e7bb",
+ "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.33.apk",
  "cert": "443e361952c3c370e524a75f9fbb5fbf31197a30d13fa23262c36408c2a89982",
- "published": "2026-11-28T22:55:28Z"
+ "published": "2026-12-03T08:47:05Z"
 }
