@@ -1,12 +1,12 @@
 {
  "channel": "prod",
  "package": "ba.polica",
- "code": 136,
- "name": "2.33",
- "notes": "Sigurnost: stranice koje samo čitaju StoreFront i MYJYSK ne mogu ništa upisati ni slati podatke na tuđe servere; upisi (poruka kupcu, Punjenje, OOPUS, SM/DM, Minus, Regulacija, AR posjeta) idu samo iz aplikacije i samo za svoj posao; prozor potvrde AR posjete pokazuje tačno ono što se šalje. Uključene i popravke ekrana 135-1 i 135-2.",
- "size": 4356121,
- "sha256": "634724ca63a25ae70ffabad1b708c659ff99e35c8b91f828518decd1b001e7bb",
- "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.33.apk",
+ "code": 137,
+ "name": "2.34",
+ "notes": "Skener čita EAN-13 i na valovitom kartonu (naopako, u sjeni); StoreFront pretraga „Svi“ prvo pokazuje artikle koji se prodaju; StoreFront kartica: Kategorije (grupa → podgrupa → vrsta/dimenzija → samo na stanju).",
+ "size": 4364381,
+ "sha256": "aaa26012ee8b78401ddde230a5b01940e4f8ef15ee296b5df3e5ad43418053c5",
+ "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.34.apk",
  "cert": "443e361952c3c370e524a75f9fbb5fbf31197a30d13fa23262c36408c2a89982",
- "published": "2026-12-03T08:47:05Z"
+ "published": "2026-12-03T17:26:49Z"
 }
