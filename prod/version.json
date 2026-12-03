@@ -1,12 +1,12 @@
 {
  "channel": "prod",
  "package": "ba.polica",
- "code": 137,
- "name": "2.34",
- "notes": "Skener čita EAN-13 i na valovitom kartonu (naopako, u sjeni); StoreFront pretraga „Svi“ prvo pokazuje artikle koji se prodaju; StoreFront kartica: Kategorije (grupa → podgrupa → vrsta/dimenzija → samo na stanju).",
+ "code": 138,
+ "name": "2.35",
+ "notes": "StoreFront liste: cijeli naziv artikla (manja slova), zaliha brže (jedan zahtjev po šifri) i ne stari; sigurnost: ograničen uvoz PDF-a, strože adrese prijave.",
  "size": 4364381,
- "sha256": "aaa26012ee8b78401ddde230a5b01940e4f8ef15ee296b5df3e5ad43418053c5",
- "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.34.apk",
+ "sha256": "d467c60397ca000063adc59a146367b84df30506b034fce2f8638bacd1e8adb2",
+ "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.35.apk",
  "cert": "443e361952c3c370e524a75f9fbb5fbf31197a30d13fa23262c36408c2a89982",
- "published": "2026-12-03T17:26:49Z"
+ "published": "2026-12-03T17:53:23Z"
 }
