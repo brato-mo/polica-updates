@@ -1,12 +1,12 @@
 {
  "channel": "prod",
  "package": "ba.polica",
- "code": 138,
- "name": "2.35",
- "notes": "StoreFront liste: cijeli naziv artikla (manja slova), zaliha brže (jedan zahtjev po šifri) i ne stari; sigurnost: ograničen uvoz PDF-a, strože adrese prijave.",
- "size": 4364381,
- "sha256": "d467c60397ca000063adc59a146367b84df30506b034fce2f8638bacd1e8adb2",
- "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.35.apk",
+ "code": 139,
+ "name": "2.36",
+ "notes": "Prijava u StoreFront se opet obnavlja sama (česte odjave od 2.33); brže zalihe na planogramu, u Kategorijama, pretrazi i Rasprodaji.",
+ "size": 4372573,
+ "sha256": "49b0f959e765d4947826c1bef26c935b0fa9fc9a659094c51a044e3ef45b01cb",
+ "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.36.apk",
  "cert": "443e361952c3c370e524a75f9fbb5fbf31197a30d13fa23262c36408c2a89982",
- "published": "2026-12-03T17:53:23Z"
+ "published": "2026-12-04T07:15:27Z"
 }
