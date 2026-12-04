@@ -1,12 +1,12 @@
 {
  "channel": "prod",
  "package": "ba.polica",
- "code": 139,
- "name": "2.36",
- "notes": "Prijava u StoreFront se opet obnavlja sama (česte odjave od 2.33); brže zalihe na planogramu, u Kategorijama, pretrazi i Rasprodaji.",
- "size": 4372573,
- "sha256": "49b0f959e765d4947826c1bef26c935b0fa9fc9a659094c51a044e3ef45b01cb",
- "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.36.apk",
+ "code": 140,
+ "name": "2.37",
+ "notes": "Sigurnost: ponovno slanje Minus liste i Regulacije potvrđuje Androidov prozor, zaštićene adrese servera i stranica aplikacije; od Androida 13 lista nedavnih aplikacija ne pokazuje sliku ekrana. Prijava ostaje stalna.",
+ "size": 4376669,
+ "sha256": "9aacc0e6eac9856230deaec68614e8fa67b1df4753418f6a61cb3652dbff70a6",
+ "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.37.apk",
  "cert": "443e361952c3c370e524a75f9fbb5fbf31197a30d13fa23262c36408c2a89982",
- "published": "2026-12-04T07:15:27Z"
+ "published": "2026-12-04T07:49:08Z"
 }
