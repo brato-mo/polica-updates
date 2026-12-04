@@ -1,12 +1,12 @@
 {
  "channel": "prod",
  "package": "ba.polica",
- "code": 140,
- "name": "2.37",
- "notes": "Sigurnost: ponovno slanje Minus liste i Regulacije potvrđuje Androidov prozor, zaštićene adrese servera i stranica aplikacije; od Androida 13 lista nedavnih aplikacija ne pokazuje sliku ekrana. Prijava ostaje stalna.",
+ "code": 141,
+ "name": "2.38",
+ "notes": "Sigurnost: stranice koje samo čitaju više ne mogu odjaviti iz StoreFronta, MYJYSK-a ni prijave firme; nova lozinka više ne briše sesije. Prijava ostaje stalna.",
  "size": 4376669,
- "sha256": "9aacc0e6eac9856230deaec68614e8fa67b1df4753418f6a61cb3652dbff70a6",
- "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.37.apk",
+ "sha256": "fefab5faba2f12eeff26b417b250d47a0fe7d7ecb6f081beb2c54c25d035b075",
+ "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.38.apk",
  "cert": "443e361952c3c370e524a75f9fbb5fbf31197a30d13fa23262c36408c2a89982",
- "published": "2026-12-04T07:49:08Z"
+ "published": "2026-12-04T21:46:42Z"
 }
