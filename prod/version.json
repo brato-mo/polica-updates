@@ -1,12 +1,12 @@
 {
  "channel": "prod",
  "package": "ba.polica",
- "code": 141,
- "name": "2.38",
- "notes": "Sigurnost: stranice koje samo čitaju više ne mogu odjaviti iz StoreFronta, MYJYSK-a ni prijave firme; nova lozinka više ne briše sesije. Prijava ostaje stalna.",
+ "code": 142,
+ "name": "2.39",
+ "notes": "Sigurnost: nijedna stranica više ne može sama otvoriti odjavu iz StoreFronta, MYJYSK-a ni prijave firme. Prijava ostaje stalna.",
  "size": 4376669,
- "sha256": "fefab5faba2f12eeff26b417b250d47a0fe7d7ecb6f081beb2c54c25d035b075",
- "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.38.apk",
+ "sha256": "a6110eb4ba9dc847b76ad9c6c82dc6280db8592d2d1846893f2e8919551082b4",
+ "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.39.apk",
  "cert": "443e361952c3c370e524a75f9fbb5fbf31197a30d13fa23262c36408c2a89982",
- "published": "2026-12-04T21:46:42Z"
+ "published": "2026-12-05T07:31:53Z"
 }
