@@ -1,12 +1,12 @@
 {
  "channel": "prod",
  "package": "ba.polica",
- "code": 144,
- "name": "2.41",
- "notes": "OOPUS: na otvorenoj narudžbi „Javi kupcu: roba je stigla“. Narudžbe: filter „Sitno“ (trpezarijske stolice nikad sitno). Uz to sve dosadašnje popravke ekrana.",
- "size": 4393117,
- "sha256": "cd563a208da2330b0128cb7dafef918301dee3f6df26ce32c079a40a8ae7aff5",
- "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.41.apk",
+ "code": 145,
+ "name": "2.42",
+ "notes": "Obavijest o novoj verziji planograma tvog odjela; cijene na ekranu artikla (na polici, sniženje ispod akcije); bez Family cijene",
+ "size": 4426154,
+ "sha256": "380fce8f370d1a9aad9dcb6db3c0367a75449185e8acee7fbe4bfe163d76d1d6",
+ "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.42.apk",
  "cert": "443e361952c3c370e524a75f9fbb5fbf31197a30d13fa23262c36408c2a89982",
- "published": "2026-12-10T07:10:24Z"
+ "published": "2026-12-10T12:33:29Z"
 }
