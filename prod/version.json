@@ -1,12 +1,12 @@
 {
  "channel": "prod",
  "package": "ba.polica",
- "code": 143,
- "name": "2.40",
- "notes": "Prijava: ako se forma za prijavu 3 puta vrati bez poruke o lozinci, automatska prijava čeka 30 min (zaštita od zaključavanja računa). Uz to nepoznata zaliha je ?, nikad 0, i ostale popravke ekrana.",
- "size": 4380765,
- "sha256": "4afc63c9037bc6191c3d02f5f593e5058a6632d5f7a3a8b259c6ef44dc6df7bc",
- "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.40.apk",
+ "code": 144,
+ "name": "2.41",
+ "notes": "OOPUS: na otvorenoj narudžbi „Javi kupcu: roba je stigla“. Narudžbe: filter „Sitno“ (trpezarijske stolice nikad sitno). Uz to sve dosadašnje popravke ekrana.",
+ "size": 4393117,
+ "sha256": "cd563a208da2330b0128cb7dafef918301dee3f6df26ce32c079a40a8ae7aff5",
+ "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.41.apk",
  "cert": "443e361952c3c370e524a75f9fbb5fbf31197a30d13fa23262c36408c2a89982",
- "published": "2026-12-09T12:10:15Z"
+ "published": "2026-12-10T07:10:24Z"
 }
