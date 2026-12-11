@@ -1,12 +1,12 @@
 {
  "channel": "prod",
  "package": "ba.polica",
- "code": 145,
- "name": "2.42",
- "notes": "Obavijest o novoj verziji planograma tvog odjela; cijene na ekranu artikla (na polici, sniženje ispod akcije); bez Family cijene",
- "size": 4426154,
- "sha256": "380fce8f370d1a9aad9dcb6db3c0367a75449185e8acee7fbe4bfe163d76d1d6",
- "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.42.apk",
+ "code": 146,
+ "name": "2.43",
+ "notes": "Vlastiti PIN aplikacije, šifrovanje podataka kupaca, mreža samo https; skener radi i dok se čitaju narudžbe",
+ "size": 4442619,
+ "sha256": "fe1f3ee93715ecbb0ff874a02f83d89c9c9e5fa827409ab5be9b70aa02caf6a1",
+ "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.43.apk",
  "cert": "443e361952c3c370e524a75f9fbb5fbf31197a30d13fa23262c36408c2a89982",
- "published": "2026-12-10T12:33:29Z"
+ "published": "2026-12-11T15:55:26Z"
 }
