@@ -1,12 +1,12 @@
 {
  "channel": "prod",
  "package": "ba.polica",
- "code": 147,
- "name": "2.44",
- "notes": "Mjerenje Androidove glavne niti u Kopiraj sažetak (traženje uzroka zastoja)",
+ "code": 148,
+ "name": "2.45",
+ "notes": "Brži ekran: prijava se više ne čita na glavnoj niti (uzrok zastoja od 2.43)",
  "size": 4483836,
- "sha256": "510f45ae9a6dca0a1697847d4033c59ab4650af99f8ec0ac200bca56b452e56a",
- "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.44.apk",
+ "sha256": "a839d1df659b28a70a473bfe81b3fb60cc185061281f0d1b7f1e8bc0f37d4222",
+ "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.45.apk",
  "cert": "443e361952c3c370e524a75f9fbb5fbf31197a30d13fa23262c36408c2a89982",
- "published": "2026-12-12T08:34:44Z"
+ "published": "2026-12-12T11:53:56Z"
 }
