@@ -1,12 +1,12 @@
 {
  "channel": "prod",
  "package": "ba.polica",
- "code": 148,
- "name": "2.45",
- "notes": "Brži ekran: prijava se više ne čita na glavnoj niti (uzrok zastoja od 2.43)",
+ "code": 149,
+ "name": "2.46",
+ "notes": "Regulacija zalihe i Minus: prozor potvrde se otvara bez zastoja; skener kaže kad kod nije barkod artikla",
  "size": 4483836,
- "sha256": "a839d1df659b28a70a473bfe81b3fb60cc185061281f0d1b7f1e8bc0f37d4222",
- "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.45.apk",
+ "sha256": "4178b2013176554d1f653afdb75ef73b726fdf91641b962a6ad7f099c8224a52",
+ "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.46.apk",
  "cert": "443e361952c3c370e524a75f9fbb5fbf31197a30d13fa23262c36408c2a89982",
- "published": "2026-12-12T11:53:56Z"
+ "published": "2026-12-12T21:56:03Z"
 }
