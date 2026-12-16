@@ -1,12 +1,12 @@
 {
  "channel": "prod",
  "package": "ba.polica",
- "code": 149,
- "name": "2.46",
- "notes": "Regulacija zalihe i Minus: prozor potvrde se otvara bez zastoja; skener kaže kad kod nije barkod artikla",
- "size": 4483836,
- "sha256": "4178b2013176554d1f653afdb75ef73b726fdf91641b962a6ad7f099c8224a52",
- "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.46.apk",
+ "code": 150,
+ "name": "2.47",
+ "notes": "Pouzdanije: prikaz stranice se oporavi, podaci se ne prepisuju poslije neuspjelog čitanja, skener i uvoz planograma",
+ "size": 4492028,
+ "sha256": "372c79d7fd6670d109c69d1926f6c1f32195b1c6e4de4d9a9cd010dc41f53c56",
+ "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.47.apk",
  "cert": "443e361952c3c370e524a75f9fbb5fbf31197a30d13fa23262c36408c2a89982",
- "published": "2026-12-12T21:56:03Z"
+ "published": "2026-12-16T16:23:29Z"
 }
