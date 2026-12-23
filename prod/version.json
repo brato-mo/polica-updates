@@ -1,12 +1,12 @@
 {
  "channel": "prod",
  "package": "ba.polica",
- "code": 151,
- "name": "2.48",
- "notes": "Sigurniji PIN: nikad se ne čuva bez ključa telefona; narudžbe kupaca i pod drugim šiframa istog artikla",
- "size": 4566169,
- "sha256": "5df3e276a791543e499b964783f876c9455c79264c82b5780b79c18d29f90c49",
- "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.48.apk",
+ "code": 152,
+ "name": "2.49",
+ "notes": "Novi planogram se javlja samo kad je PDF stvarno drugačiji; koncept piše šta je tačno novo; brže i sigurnije čitanje MYJYSK-a",
+ "size": 4582553,
+ "sha256": "fdc53c27495b01b7e1eb4731d1e61fbafb2817802e356a644ff73a0b45409257",
+ "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.49.apk",
  "cert": "443e361952c3c370e524a75f9fbb5fbf31197a30d13fa23262c36408c2a89982",
- "published": "2026-12-23T21:45:14Z"
+ "published": "2026-12-23T22:41:25Z"
 }
