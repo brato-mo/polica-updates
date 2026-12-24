@@ -1,12 +1,12 @@
 {
  "channel": "prod",
  "package": "ba.polica",
- "code": 152,
- "name": "2.49",
- "notes": "Novi planogram se javlja samo kad je PDF stvarno drugačiji; koncept piše šta je tačno novo; brže i sigurnije čitanje MYJYSK-a",
- "size": 4582553,
- "sha256": "fdc53c27495b01b7e1eb4731d1e61fbafb2817802e356a644ff73a0b45409257",
- "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.49.apk",
+ "code": 153,
+ "name": "2.50",
+ "notes": "Skener i artikal više ne čekaju StoreFront koji ne odgovara; javlja se i drugi redoslijed na polici; Punjenje čuva što kucaš",
+ "size": 4586649,
+ "sha256": "989f7552245214dcc377a681ea6dbb673d90e15ea5b5f2f1d9383b424b17e767",
+ "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.50.apk",
  "cert": "443e361952c3c370e524a75f9fbb5fbf31197a30d13fa23262c36408c2a89982",
- "published": "2026-12-23T22:41:25Z"
+ "published": "2026-12-24T13:09:11Z"
 }
