@@ -1,12 +1,12 @@
 {
  "channel": "prod",
  "package": "ba.polica",
- "code": 154,
- "name": "2.51",
- "notes": "Ista izmjena koncepta javlja se samo jednom, ne svako jutro; „Novi planogram“ se pouzdanije provjerava; adresa servera više nije u aplikaciji",
+ "code": 155,
+ "name": "2.52",
+ "notes": "Obavijest „Novi planogram“ za isti planogram stiže samo jednom, ne svako jutro dok ga ne preuzmeš",
  "size": 4590745,
- "sha256": "9d4b02f211c240bf0135ec686b371257dfe10d515feb1ed15d1fac91ed5057d4",
- "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.51.apk",
+ "sha256": "6219b9b33d581a13794b9129a6f94e33705c157acfd0974a9db2cf5dbe7d6bcf",
+ "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.52.apk",
  "cert": "443e361952c3c370e524a75f9fbb5fbf31197a30d13fa23262c36408c2a89982",
- "published": "2026-12-24T22:24:51Z"
+ "published": "2026-12-24T22:50:08Z"
 }
