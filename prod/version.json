@@ -1,12 +1,12 @@
 {
  "channel": "prod",
  "package": "ba.polica",
- "code": 153,
- "name": "2.50",
- "notes": "Skener i artikal više ne čekaju StoreFront koji ne odgovara; javlja se i drugi redoslijed na polici; Punjenje čuva što kucaš",
- "size": 4586649,
- "sha256": "989f7552245214dcc377a681ea6dbb673d90e15ea5b5f2f1d9383b424b17e767",
- "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.50.apk",
+ "code": 154,
+ "name": "2.51",
+ "notes": "Ista izmjena koncepta javlja se samo jednom, ne svako jutro; „Novi planogram“ se pouzdanije provjerava; adresa servera više nije u aplikaciji",
+ "size": 4590745,
+ "sha256": "9d4b02f211c240bf0135ec686b371257dfe10d515feb1ed15d1fac91ed5057d4",
+ "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.51.apk",
  "cert": "443e361952c3c370e524a75f9fbb5fbf31197a30d13fa23262c36408c2a89982",
- "published": "2026-12-24T13:09:11Z"
+ "published": "2026-12-24T22:24:51Z"
 }
