@@ -1,12 +1,12 @@
 {
  "channel": "prod",
  "package": "ba.polica",
- "code": 155,
- "name": "2.52",
- "notes": "Obavijest „Novi planogram“ za isti planogram stiže samo jednom, ne svako jutro dok ga ne preuzmeš",
- "size": 4590745,
- "sha256": "6219b9b33d581a13794b9129a6f94e33705c157acfd0974a9db2cf5dbe7d6bcf",
- "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.52.apk",
+ "code": 156,
+ "name": "2.53",
+ "notes": "AR artikli: biraš ko vidi posjetu u MYJYSK-u, Javno (vide je kolege) ili Samom sebi",
+ "size": 4594841,
+ "sha256": "878f9766ee68d16df5f9f493ad1de229cd3976ef4ec8c9079d44a2823a1a4ddb",
+ "url": "https://raw.githubusercontent.com/brato-mo/polica-updates/main/prod/Polica-2.53.apk",
  "cert": "443e361952c3c370e524a75f9fbb5fbf31197a30d13fa23262c36408c2a89982",
- "published": "2026-12-24T22:50:08Z"
+ "published": "2026-12-28T16:37:00Z"
 }
